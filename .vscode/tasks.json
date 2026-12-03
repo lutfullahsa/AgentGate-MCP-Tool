@@ -1,0 +1,15 @@
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Launch AgentGate Full Stack",
+      "type": "shell",
+      "command": ".\\Start_AgentGate.bat",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
