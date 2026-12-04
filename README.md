@@ -2,7 +2,7 @@
 
 [English](#english) | [Türkçe](#türkçe)
 
-> **60-Second Video Walkthrough:** `[Insert Loom Demo Video Link Here]`
+> **60-Second Video Walkthrough:** `[https://www.loom.com/share/24cbfd060edc431c91cc93834f5d1ed2]`
 
 ---
 
@@ -50,7 +50,7 @@ flowchart LR
 
 [English](#english) | [Türkçe](#türkçe)
 
-> **60-Second Video Walkthrough:** `[Insert Loom Demo Video Link Here]`
+> **60-Second Video Walkthrough:** `[https://www.loom.com/share/24cbfd060edc431c91cc93834f5d1ed2]`
 
 ---
 
